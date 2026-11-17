@@ -1,0 +1,9 @@
+.env
+env/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data/
+uploaded_document.pdf
+.vscode/
