@@ -1,9 +1,25 @@
-.env
+# Virtual environment
 env/
 venv/
+
+# API keys and environment variables
+.env
+.env.*
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+
+# IDE files
+.vscode/
+.idea/
+
+# Streamlit
 .streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db
+
 data/
 uploaded_document.pdf
-.vscode/
